@@ -1,0 +1,23 @@
+# arquivos compilados - nao devem ir pro repositorio
+*.class
+
+# arquivo de serializacao gerado em tempo de execucao
+*.ser
+
+# arquivo de relatorio gerado pelo programa
+*.txt
+
+# pastas de build do netbeans e ide
+/build/
+/dist/
+/bin/
+
+# configuracoes privadas do netbeans
+nbproject/private/
+
+# configuracoes do vscode
+.vscode/
+
+# pasta do intellij
+.idea/
+*.iml
